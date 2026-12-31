@@ -1,0 +1,55 @@
+SolaceVI : Outfit Generator 1.2.0, an add-on for the SolaceVI menu in GTA VI story mode
+=======================================================================================
+
+YOU NEED SOLACEVI FIRST. This is a page of our free menu, so it does nothing without it:
+SolaceVI : Ped Creator - Create Your OWN Ped and SHARE, version 2.0.1 or newer, the first one with Add-ons.
+https://github.com/relevant3131/outfit-body-manager/releases/latest
+Questions? Our Discord: https://discord.gg/kd5SGZCt8M
+
+INSTALL
+1. Close the game.
+2. Copy SolaceVI-OutfitGenerator.asi and the SolaceVI Outfit Generator folder into your mods folder, next to SolaceVI.asi.
+3. Start the game and open SolaceVI: F3, or hold R3 and press d-pad Left.
+4. Pick Add-ons at the bottom, then Outfit Generator.
+
+MAKE A FIT FROM A VIBE
+1. Pick Type a Vibe, write an idea, like beachy vibe or goth cowboy, and press Enter. Or pick one in Ready Vibes.
+2. Another One gives you a different one.
+
+PASTE A GTAFITS OUTFIT
+1. Open the outfit's page on GTAFits in your browser. Press Ctrl+A to select everything, then Ctrl+C to copy it.
+2. In the game pick Paste Clothes. Every piece it finds is listed, and so is what it left out.
+Copy the page itself and not its address: links aren't opened. Any other text that has the clothes' names in it works too.
+This mod isn't affiliated with GTAFits.
+
+SAVE IT AND PUT IT ON
+1. Pick Save Outfit. Nothing is saved until you do.
+2. Go back to the front page and open My Looks, then Lucia or Jason, whoever you play, and pick it by its name.
+If you have someone else's face or body on, the menu may ask you to pick it twice.
+Your makeup, nails and tattoos stay as they are.
+
+LOCK, SWAP AND CHANGE
+Press a piece for another one. Right locks it, and Redo the Rest changes everything that isn't locked.
+Change It in Words takes things like no hat, swap the shoes, all black, more gold. The Fit Before brings the last one back.
+
+MATCHING FITS
+Turn on Match, or type it: matching beach fits. Show switches between Lucia's and Jason's. Save Both saves the two.
+
+SHARE A FIT
+Copy Its Code copies it. A friend adds it in the SolaceVI app with Add a Code.
+
+HAIR AND JEWELRY
+Fits come with a hairstyle, a hair color and jewelry. To keep your own, turn Hair or Jewelry off. It's remembered.
+
+GOOD TO KNOW
+It picks by the clothes' names, not by how they look, so now and then a pick is off. Press the piece for another one.
+It works on your PC alone and asks the internet for nothing.
+Colors aren't always there: when it takes another one, it says so.
+
+NOT WORKING?
+No Add-ons in the menu? Your SolaceVI is older than 2.0.1, or this mod isn't in the same mods folder. The link is at the top.
+Anything else: send a screenshot and SolaceVI Outfit Generator\log.txt on our Discord. The log has the ideas you typed and the pieces
+picked. Of text you pasted it has only the length and the pieces found.
+
+TAKE IT OUT
+Delete SolaceVI-OutfitGenerator.asi and the SolaceVI Outfit Generator folder. The outfits you saved stay, as outfits of the menu.

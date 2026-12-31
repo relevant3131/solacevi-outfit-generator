@@ -1,0 +1,9 @@
+LIBRARY ViceHook.dll
+EXPORTS
+  scriptRegister
+  scriptUnregister
+  scriptWait
+  nativeInit
+  nativeCall
+  showNotification
+  logLine
